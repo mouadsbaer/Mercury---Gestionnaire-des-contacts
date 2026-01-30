@@ -1,0 +1,20 @@
+<!-- @if(session('success')) -->
+<div class="alert alert-success">
+    <span>{{-- session('success') --}} Group created successfully!</span>
+    <button class="alert-close">&times;</button>
+</div>
+<!-- @endif -->
+
+<!-- @if(session('error')) -->
+<div class="alert alert-error">
+    <span>{{-- session('error') --}} An error occurred.</span>
+    <button class="alert-close">&times;</button>
+</div>
+<!-- @endif -->
+
+<!-- @if(session('info')) -->
+<div class="alert alert-info">
+    <span>{{-- session('info') --}} Update available.</span>
+    <button class="alert-close">&times;</button>
+</div>
+<!-- @endif -->
